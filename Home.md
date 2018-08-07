@@ -6,7 +6,7 @@ Yari Editor's user interface is designed to be simple to understand and familiar
 ### 1.1 - Welcome Screen
 ![](images/welcome_view.png)
 
-Upon launching the application, you will be greated by the welcome screen. Here, you are provided with quick links to get started immediately.
+Upon launching the application, you will be greeted by the welcome screen. Here, you are provided with quick links to get started immediately.
 
 The left of the welcome screen displays recommended files. These are files you recently worked on, or files found in your project directory, which can be set within the application's settings. Double-clicking on any of these will open the file immediately.
 

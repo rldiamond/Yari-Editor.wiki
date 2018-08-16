@@ -145,3 +145,18 @@ Yari Editor comes equipped with numerous keyboard shortcuts to make the process 
 | CTRL + DEL      | Delete Row    |
 | CTRL + UP       | Move Row Up   |
 | CTRL + DOWN     | Move Row Down |
+
+## Section 4: Excel Importing
+Yari Editor is capable of importing Excel files if that is the user's preferred method. A compatible template for importing is available [here](../../excel/src/test/resources/excel_template.xlsx).
+
+![](images/excel.png)
+
+The first five rows are dedicated to defining conditions and actions. The provided Excel template includes data validation for these cells for easier data entry.
+
+1. Type: Enter either ```condition``` or ```action```.
+2. Data Type: Enter any valid data type.
+3. Comparator Type: Enter any valid comparator.
+4. Method Name: Enter a method name.
+5. Name: Enter a user-friendly name.
+
+The following rows are for entering your row data. There can be any number of rows, but each column containing a condition or action should have a value (do not leave any blank cells in a row you intend to use).

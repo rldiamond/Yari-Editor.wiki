@@ -147,7 +147,7 @@ Yari Editor comes equipped with numerous keyboard shortcuts to make the process 
 | CTRL + DOWN     | Move Row Down |
 
 ## Section 4: Excel Importing
-Yari Editor is capable of importing Excel files if that is the user's preferred method. A compatible template for importing is available [here](../excel/src/test/resources/excel_template.xlsx).
+Yari Editor is capable of importing Excel files if that is the user's preferred method. A compatible template for importing is available [here](../blob/master/src/test/resources/test_excel_table.xlsx).
 
 ![](images/excel.png)
 
